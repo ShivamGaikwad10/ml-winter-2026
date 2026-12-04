@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (document how to download it in the project README instead)
+data/
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# Models and training artifacts
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.pkl
+*.joblib
+runs/
+wandb/
+lightning_logs/
+
+# Kaggle credentials
+kaggle.json
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
